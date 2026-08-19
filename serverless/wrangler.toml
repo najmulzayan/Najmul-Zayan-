@@ -1,0 +1,12 @@
+name = "najmul-zayan-ai-gateway"
+main = "cloudflare-worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Configure secrets using wrangler cli:
+# wrangler secret put GEMINI_API_KEY
+# wrangler secret put GROK_API_KEY
+# wrangler secret put OPENAI_API_KEY
+# wrangler secret put FOURTH_AI_API_KEY
